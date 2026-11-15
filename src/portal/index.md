@@ -463,6 +463,7 @@ Official web presences of non-web entities. The purpose of this section is to re
 - [Yarn v1](https://classic.yarnpkg.com/lang/en/)
 - [Yarn v3](https://v3.yarnpkg.com/)
 - [Yarn v4](https://yarnpkg.com/)
+- [Zig](https://ziglang.org/)
 - [Zod](https://zod.dev/)
 
 ### Software - Specifications <hs-meta keywords="reference"></hs-meta>
