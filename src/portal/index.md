@@ -847,6 +847,7 @@ See Channel 3 of [Culture Machine](https://tv.benchristel.com/).
 - [EU.org](https://nic.eu.org/) - Free subdomain names for individuals and nonprofits.
 - [surge.sh](https://surge.sh) - Put any folder of HTML files on the web instantly.
 - [codeberg.org](https://codeberg.org/) - Free indie git hosting <hs-meta keywords="github"></hs-meta>
+- [OpenCommit](https://opencommit.eu/) - Free git hosting, run by a Dutch nonprofit
 - [Forgejo](https://forgejo.org/) - Self-hosted git web UI, comparable to GitHub
 - [Gitea](https://gitea.com) - Self-hosted git web UI, comparable to GitHub
 - [js.org](https://js.org) - Free subdomains for JavaScript projects using [GitHub Pages](https://pages.github.com/).
