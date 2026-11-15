@@ -662,7 +662,7 @@ See Channel 3 of [Culture Machine](https://tv.benchristel.com/).
 - [The Lost Media Wiki](https://lostmediawiki.com) - Some lost and found, others just lost.
 - [The Roud Folksong Index](https://archives.vwml.org/search/roud) - a database of around 25,000 English and Scottish folk songs, compiled by Steve Roud. See also the [List of Folk Songs by Roud Number on Wikipedia](https://en.wikipedia.org/wiki/List_of_folk_songs_by_Roud_number) and the [Roud Folk Song Index series on MusicBrainz](https://musicbrainz.org/series/4e817004-53ed-438e-96da-88e27fb8d872).
 - [List of the Child Ballads on Wikipedia](https://en.wikipedia.org/wiki/List_of_the_Child_Ballads) - another list of English and Scottish folk songs.
-- [Musical Traditions](https://www.mustrad.org.uk/) - "The Magazine for Traditional Music throughout the world"
+- [Musical Traditions](https://mustrad.co.uk/) - "The Magazine for Traditional Music throughout the world"
 
 ### Buying / Downloading
 
@@ -733,9 +733,8 @@ See Channel 3 of [Culture Machine](https://tv.benchristel.com/).
 ## Reviving Civilization
 
 - [A Solarpunk Manifesto](https://iandennismiller.github.io/solarpunk/manifesto/english.html).
-  [Mirrored at Skyhold.org](https://skyhold.org/solarpunk/index.html).
+  [Mirrored at Skyhold.org](https://skyhold.org/solarpunk/).
 - [Petit Manifeste Low-Tech](https://ploum.net/2025-05-16-manifeste-lowtech.html) (en français)
-- [Skyhold's list of solarpunk and collapsepunk resources](https://skyhold.org/solarpunk/links.html)
 - [Diome](https://diome.xyz/) - Technology for a regenerative civilization. By Andrea Farias.
 - [Meaningness](https://meaningness.com/) by [David Chapman](https://meaningness.com/about-my-sites). A work-in-progress philosophy book.
 - [Life Itself](https://lifeitself.org/)
@@ -753,7 +752,7 @@ See Channel 3 of [Culture Machine](https://tv.benchristel.com/).
 - [Structure and Interpretation of Computer Programs (PDF)](https://web.mit.edu/6.001/6.037/sicp.pdf) by Abelson, Sussman, and Sussman.
 - [John Lions' "Commentary on the Sixth Edition Unix Operating System"](http://www.lemis.com/grog/Documentation/Lions/)
 - [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) by Remzi and Andrea Arpaci-Dusseau.
-- [The Systems Bible (Systemantics 3rd Ed.)](https://www.generalsystemantics.com/product/the-systems-bible/) by John Gall
+- The Systems Bible (Systemantics 3rd Ed.) by John Gall (dead link — anyone know where to buy this book?)
 - [Martin Kleppmann's Website](https://martin.kleppmann.com/) - research on distributed, local-first, and peer-to-peer systems.
 - [Beautiful Software](https://www.buildingbeauty.org/beautiful-software) - a course in Christopher Alexander's methods and philosophy, for software people. See also the reading list at [beautiful.software](https://beautiful.software/)
 - [Dreamsongs.com](https://dreamsongs.com) - Richard P. Gabriel's personal site, containing his poetry and essays about Lisp, Christopher Alexander, and software.
@@ -827,7 +826,7 @@ See Channel 3 of [Culture Machine](https://tv.benchristel.com/).
 - [CSS Grid Layout Guide](https://css-tricks.com/snippets/css/complete-guide-grid/)
 - [Every Layout](https://every-layout.dev/) - how to create fundamental layout primitives with CSS
 - [caniuse.com](https://caniuse.com) - Find out which browsers support a given feature (in JavaScript, CSS, HTML, or SVG).
-- [MemoryManagement.org](https://www.memorymanagement.org/) - Approaches to garbage collection and more.
+- [MemoryManagement.org](https://web.archive.org/web/20260703133315/https://www.memorymanagement.org/) - Approaches to garbage collection and more.
 - [List of Common MIME Types](https://developer.mozilla.org/en-US/docs/Web/HTTP/MIME_types/Common_types) on MDN
 - [TypeScript Utility Types](https://www.typescriptlang.org/docs/handbook/utility-types.html) <hs-meta keywords="ts"></hs-meta>
 - [Java SE Documentation](https://docs.oracle.com/en/java/javase/)
@@ -864,7 +863,7 @@ See Channel 3 of [Culture Machine](https://tv.benchristel.com/).
 - [Ask Tog](https://asktog.com/) - Bruce Tognazzini (early employee at Apple)'s thoughts on UX design.
 - [Laws of UX](https://lawsofux.com/) - Facts about humans that every designer should keep in mind!
 - [Contrast Rebellion](https://contrastrebellion.com/) - A manifesto against low-contrast websites.
-- [CSS Fonts (cssfontstack.com)](https://www.cssfontstack.com/) - lists web-safe fonts that most computers have installed, so you can craft `font-family` values that will look good cross-platform.
+- [CSS Fonts (cssfontstack.com)](https://web.archive.org/web/20260310044823/https://www.cssfontstack.com/) - lists web-safe fonts that most computers have installed, so you can craft `font-family` values that will look good cross-platform.
 - [Modern Font Stacks](https://modernfontstacks.com/) - cross-platform `font-family` values for over a dozen typeface styles.
 - [David Jonathan Ross Fonts](https://djr.com/)
 - [Vollkorn Font](http://vollkorn-typeface.com/)
@@ -970,7 +969,7 @@ See also [my /uses page](/uses).
 
 - [FrogFind](http://frogfind.com/) - Searches the web with DuckDuckGo, but removes all JavaScript and CSS from the linked pages
 - [Slop Evader](https://tegabrain.com/Slop-Evader) - Search the pre-AI web. Browser extension for [Chrome](https://chromewebstore.google.com/detail/slop-evader/mlofdhcgaaimlpbjlhpfnpjfpebjpdpp) and [Firefox](https://addons.mozilla.org/en-US/firefox/addon/slop-evader/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search).
-- [Stract](https://stract.com/) - A search engine that lets you use customizable filters called [optics](https://stract.com/settings/optics) (h/t [Seirdy])
+- Stract - OFFLINE - A search engine that lets you use customizable filters called optics (h/t [Seirdy])
 - [Search My Site](https://searchmysite.net) - A search engine that only returns results from personal sites. (h/t [C Jackdaw])
 - [Wiby](https://wiby.me/)
 - [Marginalia](https://marginalia-search.com/) (formerly [marginalia.nu](https://marginalia.nu/))
@@ -1026,10 +1025,6 @@ See also [my /uses page](/uses).
 ### Prototyping
 
 - [Regex 101](https://regex101.com/) - Evaluates and debugs regular expressions. Supports many regex dialects including PCRE and JavaScript.
-
-### Other Lists of Tools
-
-- [Dan's Tools](https://www.danstools.com/) - A list of web tools, most of which are data-converters.
 
 ## Commerce
 
@@ -1280,7 +1275,7 @@ into one searchable, cross-referenced database.
 - [Terrible Lizard](https://terriblelizard.info/) - free and open access to journal articles; internet privacy; website building resources.
 - [Public Domain Review](https://publicdomainreview.org/) - collections of public domain writing and art (h/t [Melon]).
 - [Ruby Klover's website](https://www.bruh.ltd)
-- [Brandon's Journal](https://brandons-journal.com/links/) - includes a collection of blogs and websites about internet history, film, comics, pop culture, and Buddhism.
+- [Brandon's Journal](https://brandons-journal.com/page/links) - includes a collection of blogs and websites about internet history, film, comics, pop culture, and Buddhism.
 - [The Cidoku Network](https://cidoku.net/links/)
 - [Website Review](https://websitereview.neocities.org/) - a virtual library of deepweb and www sites.
 - [Melon's Fav Hyperlinks](https://melonking.net/melon?z=/links)
