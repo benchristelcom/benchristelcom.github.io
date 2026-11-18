@@ -1199,6 +1199,7 @@ Related: [Wikipedia's list of paper-and-pencil games](https://en.wikipedia.org/w
 - [Antique Pattern Library](https://antiquepatternlibrary.org/)
 - [Open Stitch Dictionary](https://stitch.thefrugalgamer.net/index.php?title=Main_Page) - crochet, knitting, embroidery, and more!
 - [Friendship Bracelets](https://friendship-bracelets.net/)
+- [How to Darn a Sock](https://skyhold.org/sew/mend/)
 
 ### Knots and Ropework
 
