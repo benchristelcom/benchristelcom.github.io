@@ -1181,6 +1181,11 @@ Related: [Wikipedia's list of paper-and-pencil games](https://en.wikipedia.org/w
 - [Radyo an Gernewegva](https://anradyo.com/) - Radio of the Cornish Language Community. See also [Pellwolok an Gernewegva](https://www.youtube.com/user/KernowPods) on YouTube.
 - [Kernewegva.com](https://kernewegva.com/) - A website about Cornish, in Cornish.
 
+### Sanskrit
+
+- [Learn Sanskrit Online](https://learnsanskrit.org/)
+- [Sanskrit Library](https://sanskritlibrary.org/) - including dictionaries
+
 ### English & Multilingual Dictionaries
 
 - [OED](https://www.oed.com/) - The Oxford English Dictionary
