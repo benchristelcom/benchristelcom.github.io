@@ -663,6 +663,7 @@ See Channel 3 of [Culture Machine](https://tv.benchristel.com/).
 - [The Roud Folksong Index](https://archives.vwml.org/search/roud) - a database of around 25,000 English and Scottish folk songs, compiled by Steve Roud. See also the [List of Folk Songs by Roud Number on Wikipedia](https://en.wikipedia.org/wiki/List_of_folk_songs_by_Roud_number) and the [Roud Folk Song Index series on MusicBrainz](https://musicbrainz.org/series/4e817004-53ed-438e-96da-88e27fb8d872).
 - [List of the Child Ballads on Wikipedia](https://en.wikipedia.org/wiki/List_of_the_Child_Ballads) - another list of English and Scottish folk songs.
 - [Musical Traditions](https://mustrad.co.uk/) - "The Magazine for Traditional Music throughout the world"
+- [Discography of American Historical Recordings](https://adp.library.ucsb.edu/) - Database of early 20th century recorded music
 
 ### Buying / Downloading
 
