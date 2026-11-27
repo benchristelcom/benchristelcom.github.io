@@ -433,6 +433,7 @@ Official web presences of non-web entities. The purpose of this section is to re
 - [NodeJS](https://nodejs.org/)
 - [Node Version Manager](https://github.com/nvm-sh/nvm)
 - [NPM](https://npmjs.com/) - [docs](https://docs.npmjs.com/)
+- [PEG.js](https://www.npmjs.com/package/pegjs) - Parser generator in JavaScript using Parser Expression Grammars
 - [PeerJS](https://peerjs.com/)
 - [Playwright](https://playwright.dev/)
 - [Plotly](https://plotly.com/) - JS charts &amp; graphs<hs-meta keywords="javascript charting graphing plotting"></hs-meta>
