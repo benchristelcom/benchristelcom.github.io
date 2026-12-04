@@ -781,6 +781,7 @@ See Channel 3 of [Culture Machine](https://tv.benchristel.com/).
 - [Arrakis: The Operating System Is the Control Plane](https://dl.acm.org/doi/10.1145/2812806) - as seen in [The 30 Million Line Problem](https://www.youtube.com/watch?v=kZRE7HIO3vk&pp=ygUbdGhlIDMwIG1pbGxpb24gbGluZSBwcm9ibGVt0gcJCcQLAYcqIYzv).
 - [An Introduction to Computer Networks](https://intronetworks.cs.luc.edu/) - Peter L Dordal
 - [nand2tetris](https://www.nand2tetris.org/) - The _NAND to Tetris_ course, by Noam Nisan and Shimon Schocken
+- [The Economic Value of Rapid Response Time](https://jlelliotton.blogspot.com/p/the-economic-value-of-rapid-response.html) - Walter J. Doherty and Ahrvind J. Thadani, 1982. Origin of the [Doherty Threshold](https://github.com/benchristel/benchristel.github.io/wiki/DohertyThreshold).
 
 [More papers, catalogued by Bret Victor on worrydream.com](https://worrydream.com/refs/by-date.html)
 
@@ -1186,6 +1187,7 @@ Related: [Wikipedia's list of paper-and-pencil games](https://en.wikipedia.org/w
 
 - [Learn Sanskrit Online](https://learnsanskrit.org/)
 - [Sanskrit Library](https://sanskritlibrary.org/) - including dictionaries
+- [Sanskrit Documents](https://sanskritdocuments.org/) - many texts
 
 ### English & Multilingual Dictionaries
 
