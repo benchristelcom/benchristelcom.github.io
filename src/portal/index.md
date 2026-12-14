@@ -854,6 +854,7 @@ See Channel 3 of [Culture Machine](https://tv.benchristel.com/).
 - [Gitea](https://gitea.com) - Self-hosted git web UI, comparable to GitHub
 - [js.org](https://js.org) - Free subdomains for JavaScript projects using [GitHub Pages](https://pages.github.com/).
 - [List of MediaWiki hosting providers](https://www.mediawiki.org/wiki/Hosting_services) - Create your own wiki!
+- [Discourse](https://www.discourse.org/) - Discussion forum platform
 - [iGrant.io](https://igrant.io/datapod.html) - [Solid] pod provider <hs-meta keywords="data file blob store storage"></hs-meta>
 - [Inrupt](https://start.inrupt.com/profile) - [Solid] pod provider <hs-meta keywords="data file blob store storage"></hs-meta>
 - [Tuta](https://tuta.com) - privacy-respecting email and cloud storage provider (h/t [Alex Zee])<hs-meta keywords="google docs drive gmail mail"></hs-meta>
@@ -1337,6 +1338,7 @@ into one searchable, cross-referenced database.
 
 - [MelonLand Forum](https://melonking.net/frames/forum)
 - [quxnet](https://quxnet.net/about) - a private network with old internet manners
+- [32-Bit Cafe](https://32bit.cafe/)
 
 ## Settings
 
