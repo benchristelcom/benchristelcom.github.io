@@ -855,6 +855,7 @@ See Channel 3 of [Culture Machine](https://tv.benchristel.com/).
 - [js.org](https://js.org) - Free subdomains for JavaScript projects using [GitHub Pages](https://pages.github.com/).
 - [List of MediaWiki hosting providers](https://www.mediawiki.org/wiki/Hosting_services) - Create your own wiki!
 - [Discourse](https://www.discourse.org/) - Discussion forum platform
+- [Lemmy](https://join-lemmy.org/) - Decentralized discussion forum platform
 - [iGrant.io](https://igrant.io/datapod.html) - [Solid] pod provider <hs-meta keywords="data file blob store storage"></hs-meta>
 - [Inrupt](https://start.inrupt.com/profile) - [Solid] pod provider <hs-meta keywords="data file blob store storage"></hs-meta>
 - [Tuta](https://tuta.com) - privacy-respecting email and cloud storage provider (h/t [Alex Zee])<hs-meta keywords="google docs drive gmail mail"></hs-meta>
@@ -1232,11 +1233,12 @@ h/t [Low Tech Magazine](https://solar.lowtechmagazine.com/2010/06/how-to-tie-the
 - [Every default macOS (and OSX) wallpaper, in glorious 6K resolution](https://512pixels.net/projects/default-mac-wallpapers-in-5k/) courtesy of [512 Pixels](https://512pixels.net).
 - [Version Museum](https://versionmuseum.com/) - Screenshots of old software<hs-meta keywords="uis guis user interfaces"></hs-meta>
 
-## Publicly Available Data
+## Publicly Available Data<hs-meta keywords="databases"></hs-meta>
 
 - [FAA Registry N-Number Search](https://registry.faa.gov/AircraftInquiry/Search/NNumberInquiry) - look up public data on aircraft by n-number (tail number).
 - [KFF](https://www.kff.org/) (formerly the Kaiser Family Foundation) - public health data
 - [Macrotrends](https://macrotrends.net) - economic and financial data over time
+- [USDA FoodData Central](https://fdc.nal.usda.gov/food-search) - nutrition data
 
 ## Information Science
 
@@ -1339,6 +1341,8 @@ into one searchable, cross-referenced database.
 - [MelonLand Forum](https://melonking.net/frames/forum)
 - [quxnet](https://quxnet.net/about) - a private network with old internet manners
 - [32-Bit Cafe](https://32bit.cafe/)
+- [lemmy.ml](https://lemmy.ml/) - Free and open-source software (FOSS)
+  enthusiasts focused on security and privacy.
 
 ## Settings
 
