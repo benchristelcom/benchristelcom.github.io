@@ -16,7 +16,9 @@ I'm Ben. By day I write code for [Khan Academy](https://www.khanacademy.org/); b
 
 - <a href="https://tv.benchristel.com"><img src="/assets/culture-machine-screenshot.png" alt="a screenshot of Culture Machine" class="project-image"></a> [Culture Machine](https://tv.benchristel.com/) - The digital equivalent of touching grass. Thousands of hand-picked YouTube videos to amuse, confuse, and delight you, played in a neverending random sequence.
 
-- [The Wayward Web](https://waywardweb.org) - A webring. A collaborative effort to map the useful, human parts of the web.
+- <a href="https://waywardweb.org/"><img src="/assets/wayward-webring-screenshot.png" alt="a screenshot of the Wayward Webring website" class="project-image"></a> [The Wayward Webring](https://waywardweb.org/) - A collaborative effort to map the useful, human parts of the web.
+
+- <a href="https://search.waywardweb.org/"><img src="/assets/waystrands-screenshot.png" alt="a screenshot of the Waystrands search engine" class="project-image"></a> [Waystrands](https://search.waywardweb.org/) - A hand-indexed search engine curated by the members of the Wayward Webring.
 
 - [Cookbook](/recipes) - Hearty one-pot vegetarian meals.
 
