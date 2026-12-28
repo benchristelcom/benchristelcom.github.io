@@ -1039,6 +1039,7 @@ See also [my /uses page](/uses).
 
 - [AlternativeTo](https://alternativeto.net/) - Search for things you don't like, find things you don't know about!
 - [Circular Living](https://circularlivingco.com)
+- [Liberapay](https://liberapay.com/) - Free Software payment platform
 
 ## Housekeeping
 
