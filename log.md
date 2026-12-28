@@ -87,7 +87,7 @@ mdsite 0.6.0 improves on the previous release, 0.5.1, by adding support for GitH
 
 ### marss
 
-Marss is actually getting its _first_ release, so there isn't much to say about it that's not covered by [the documentation](https://github.com/benchristel/marss/blob/v0.0.0/README.md).
+Marss is actually getting its _first_ release, so there isn't much to say about it that's not covered by [the documentation](https://codeberg.org/benchristel/marss/src/tag/v0.0.0#readme).
 
 I wrote marss because I couldn't find a markdown-to-RSS generator that took a _single_ changelog file as input. All the existing ones seem oriented toward blogs: they read a directory of posts, and generate a feed entry for each post. Contrary to what you might assume from its name, my _web log_ is not a blog. It is neither a series of standalone articles, nor a stream-of-consciousness social media feed. I think of it more as a unified changelog for all of my web presences — and crucially, one that includes only _notable_ changes that I think are worth emailing people about. In order for this to work, the web log has to be decoupled from the changes to actual content (prose and software), because I update that stuff all the time in fairly insignificant ways. I'm also constantly [writing drafts in public](https://github.com/benchristel/benchristel.github.io/wiki) — for my own convenience, because they're easier to find that way. So an RSS feed that notified people of every file I created or updated would be obnoxiously frequent.
 
@@ -171,7 +171,7 @@ Can anyone in the audience help me out? Send email to benchristel at gmail.com. 
 
 ### Working On
 
-- [marss](https://github.com/benchristel/marss), a Markdown-to-RSS converter. It's not quite ready for release, but I'm already using it to generate the RSS feed for this page.
+- [marss](https://codeberg.org/benchristel/marss), a Markdown-to-RSS converter. It's not quite ready for release, but I'm already using it to generate the RSS feed for this page.
 
 ## 2024-07-31: Site Updates
 

@@ -588,12 +588,12 @@ Official web presences of non-web entities. The purpose of this section is to re
 - [Bastion](https://bastionhome.github.io/) - A big directory of links. The predecessor of this page.
 - [The Cave](https://benchristel.github.io/the-cave/) - Helps you keep track of short-term tasks with deep dependencies.
 - [Auracle](https://benchristel.github.io/auracle) - A word generator for conlangs. Give it some examples of your desired aesthetic, and get more in return.
-- [Audition](https://github.com/benchristel/audition) - A command-line tool that keeps the prose description of your conlang up to date with its morphology and lexicon.
+- [Audition](https://codeberg.org/benchristel/audition) - A command-line tool that keeps the prose description of your conlang up to date with its morphology and lexicon.
 - [The One Grammar to Rule Them All](/conlangs/ogtrta) (OGTRTA) - The Lisp of conlangs. A syntax template for people who don't want to think about syntax anymore.
 - [wwwebring](https://www.npmjs.com/package/wwwebring) - A fully clientside webring widget for static sites. Powers [the Wayward Web](https://waywardweb.org).
-- [LynX](https://github.com/benchristel/LynX) - My Linux Mint theme. Re-skins Linux to look and feel like "big cat"-era Mac OSX. Don't ask me how it's pronounced.
-- [autokeyconf](https://github.com/benchristel/autokeyconf) - Rebinds shortcut keys system-wide on Linux.
-- ["Frost" theme for Docky](https://github.com/benchristel/docky-frost) - An OSX-style dock for Linux.
+- [LynX](https://codeberg.org/benchristel/LynX) - My Linux Mint theme. Re-skins Linux to look and feel like "big cat"-era Mac OSX. Don't ask me how it's pronounced.
+- [autokeyconf](https://codeberg.org/benchristel/autokeyconf) - Rebinds shortcut keys system-wide on Linux.
+- ["Frost" theme for Docky](https://codeberg.org/benchristel/docky-frost) - An OSX-style dock for Linux.
 
 [iyashikei]: https://innerspiral.lol/blog-entry-13
 
@@ -1134,7 +1134,7 @@ As seen on [Culture Machine](https://tv.benchristel.com/):
 
 ### Heroes of Might and Magic IV
 
-- [maps4heroes.com](https://www.maps4heroes.com/heroes4/maps.php) - A huge collection of high-quality player-made maps. See also my own [map archive](https://github.com/benchristel/heroes-iv-map-archive).
+- [maps4heroes.com](https://www.maps4heroes.com/heroes4/maps.php) - A huge collection of high-quality player-made maps. See also my own [map archive](https://codeberg.org/benchristel/heroes-iv-map-archive).
 - [heroesofmightandmagic.com](http://www.heroesofmightandmagic.com/heroes4/heroesofmightandmagic4iv.shtml) - The official website, with descriptions of every hero, creature, spell, artifact, and building.
 - [Heroes Community Forums](http://heroescommunity.com)
 - [Army Strength Calculator](https://benchristel.github.io/heroes-iv-army-calculator)<hs-meta keywords="creature ratings page"></hs-meta>

@@ -53,12 +53,12 @@ Projects I actively use and maintain.
 - [marss](https://www.npmjs.com/package/marss) - A markdown-to-RSS converter. Turns your microblog or changelog into an RSS feed.
 - [taste](https://npmjs.com/package/@benchristel/taste) - Simple, speedy JavaScript test framework
 - [hypersearch](https://www.npmjs.com/package/@benchristel/hypersearch) - Powers the searchbar on the [web portal](/portal) page.
-- [audition](https://github.com/benchristel/audition) - A command-line tool that keeps the prose description of your conlang up to date with its morphology and lexicon.
+- [audition](https://codeberg.org/benchristel/audition) - A command-line tool that keeps the prose description of your conlang up to date with its morphology and lexicon.
 - [The One Grammar to Rule Them All](/conlangs/ogtrta) - The Lisp of conlangs. A syntax template for people who don't want to think about syntax anymore.
 - [wwwebring](https://www.npmjs.com/package/wwwebring) - A fully clientside webring widget for static sites. Powers [the Wayward Web](https://waywardweb.org).
-- [LynX](https://github.com/benchristel/LynX) - My Linux Mint theme. Re-skins Linux to look and feel like "big cat"-era Mac OSX. Don't ask me how it's pronounced.
-- [autokeyconf](https://github.com/benchristel/autokeyconf) - Rebinds shortcut keys system-wide on Linux.
-- ["Frost" theme for Docky](https://github.com/benchristel/docky-frost) - An OSX-style dock for Linux.
+- [LynX](https://codeberg.org/benchristel/LynX) - My Linux Mint theme. Re-skins Linux to look and feel like "big cat"-era Mac OSX. Don't ask me how it's pronounced.
+- [autokeyconf](https://codeberg.org/benchristel/autokeyconf) - Rebinds shortcut keys system-wide on Linux.
+- ["Frost" theme for Docky](https://codeberg.org/benchristel/docky-frost) - An OSX-style dock for Linux.
 - [yt](https://benchristel.github.io/yt/) - Watch YouTube without ads or tracking. Pairs great with [LeechBlock](https://www.proginosko.com/leechblock/).
 
 ### Minor Artifacts
@@ -75,7 +75,7 @@ Projects I haven't done anything with in a while.
 
 - [Auracle](https://benchristel.github.io/auracle) - A word generator for conlangs. Give it some examples of your desired aesthetic, and get more in return.
 - [Aether Author](http://benchristel.github.io/aether-author/) - Stream-of-consciousness writing tool. Hides everything but the last few characters, so you can write without your writing getting in the way.
-- [Hashema](https://github.com/benchristel/hashema) - a Ruby gem for checking if a data structure conforms to a schema / type definition. Designed to be more ergonomic and flexible than [JSON Schema](https://json-schema.org/).
+- [Hashema](https://codeberg.org/benchristel/hashema) - a Ruby gem for checking if a data structure conforms to a schema / type definition. Designed to be more ergonomic and flexible than [JSON Schema](https://json-schema.org/).
 
 ## Miscellany
 

@@ -45,7 +45,7 @@ I started making it, was this:
 > The solution? Curate a set of videos that have some chance of being delightful
 > or informative, and that have rewatch potential, and then just shuffle them.
 >
-> [Culture Machine README](https://github.com/benchristel/tv#culture-machine)
+> [Culture Machine README](https://codeberg.org/benchristel/tv#culture-machine)
 
 Okay, but... a clock ticking forever? Really? How is that "delightful or
 informative"? In truth, I don't have much of an excuse for the clock channel,

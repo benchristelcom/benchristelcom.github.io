@@ -111,7 +111,7 @@ Some things I've done to make my tech experiences better:
 - Made a lil [website][portal] (not as hard as you might think! E.g. my sister made [her website] with no prior experience and only a small amount of coaching from me.) Good starting places are [Neocities] or [Nekoweb].
 - Installed [New Tab Override] so my browser would open my
   [web portal page][portal] on each new tab.
-- [Switched to Linux](https://github.com/benchristel/lynx).
+- [Switched to Linux](https://codeberg.org/benchristel/lynx).
 - [Started a community of personal websites](https://waywardweb.org/). At the
   start, this involved cold-emailing people and asking them to join, which was
   pretty scary! What I learned from this experience is that people who have

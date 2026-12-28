@@ -28,7 +28,7 @@ What does it mean for code to evince this property? Recall that the major center
 
 Positively shaped code is neighborly. It takes its shape while allowing its neighbors to take theirs.
 
-Here’s a simple example: a [removePrefix](https://github.com/benchristel/mdsite/blob/bcb173509b0813d69a4fe65c28df7b9cef4172ff/src/lib/strings.ts) function, from my book-compiler `mdsite`. You can probably understand what this code does, and perhaps imagine using it in your own software, without knowing anything about the program it’s from.
+Here’s a simple example: a [removePrefix](https://codeberg.org/benchristel/mdsite/src/commit/bcb173509b0813d69a4fe65c28df7b9cef4172ff/src/lib/strings.ts#L11-L17) function, from my book-compiler `mdsite`. You can probably understand what this code does, and perhaps imagine using it in your own software, without knowing anything about the program it’s from.
 
 ```
 export function removePrefix(s: string, prefix: string): string {

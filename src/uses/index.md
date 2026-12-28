@@ -20,8 +20,8 @@ span[inert] { position: absolute; width: 1px; height: 1px; overflow: hidden; }
   - 32GB RAM (probably more than I need)
 - [Linux Mint 20.3](https://www.linuxmint.com/)
   - Cinnamon desktop
-  - [LynX theme](https://github.com/benchristel/LynX)
-  - [macOS keybindings](https://github.com/benchristel/autokeyconf)
+  - [LynX theme](https://codeberg.org/benchristel/LynX)
+  - [macOS keybindings](https://codeberg.org/benchristel/autokeyconf)
 - WASD 87-key keyboard with Cherry MX brown switches and Mac keycaps
 
 ## Phone
@@ -82,7 +82,7 @@ span[inert] { position: absolute; width: 1px; height: 1px; overflow: hidden; }
 - [Bun](https://bun.sh/) - blazing fast, but somewhat crash-prone replacement for node and npm that also implements some web APIs (but no DOM). I use Bun to run [mdsite](https://benchristel.github.io/mdsite) and [Taste](https://www.npmjs.com/package/@benchristel/taste) tests.
 - [pnpm](https://pnpm.io/) - Replaces `npm`.
 - [Prettier](https://prettier.io) - On many of my older projects, I use Prettier for code formatting.
-- [ESLint](https://eslint.org/) - On my more recent projects, I've been formatting code with ESLint and the [@stylistic](https://eslint.style/) plugin. It's more flexible than Prettier. [Here is an example of how I've configured it](https://github.com/benchristel/marss/blob/7048cda9e38fcc26578b92d07b73eb0eb3966f5a/eslint.config.js). For the reasons why I switched, see [Anthony Fu's post "Why I don't use Prettier"](https://antfu.me/posts/why-not-prettier).
+- [ESLint](https://eslint.org/) - On my more recent projects, I've been formatting code with ESLint and the [@stylistic](https://eslint.style/) plugin. It's more flexible than Prettier. [Here is an example of how I've configured it](https://codeberg.org/benchristel/marss/src/7048cda9e38fcc26578b92d07b73eb0eb3966f5a/eslint.config.js). For the reasons why I switched, see [Anthony Fu's post "Why I don't use Prettier"](https://antfu.me/posts/why-not-prettier).
 - [mdsite](https://benchristel.github.io/mdsite) - My static site generator.
 - [Preact](https://preactjs.com/) - Lightweight reactive UI library. Implements the React API, so you can use third-party React components.
 - [Husky](https://typicode.github.io/husky/) - Git hooks framework.
