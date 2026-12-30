@@ -437,7 +437,6 @@ Official web presences of non-web entities. The purpose of this section is to re
 - [PEG.js](https://www.npmjs.com/package/pegjs) - Parser generator in JavaScript using Parser Expression Grammars
 - [PeerJS](https://peerjs.com/)
 - [Playwright](https://playwright.dev/)
-- [Plotly](https://plotly.com/) - JS charts &amp; graphs<hs-meta keywords="javascript charting graphing plotting"></hs-meta>
 - [PmWiki](https://www.pmwiki.org/wiki/PmWiki/PmWiki)
 - [pnpm](https://pnpm.io/)
 - [Preact](https://preactjs.com/)
